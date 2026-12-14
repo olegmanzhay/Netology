@@ -21,7 +21,7 @@ CPU/RAM/FS - утилизация
 Работа с сетью
     
     Модель OSI
-        ![img_1.png](img_1.png)
+        ![img_2.png](img_2.png)
     Утилиты
         
         
